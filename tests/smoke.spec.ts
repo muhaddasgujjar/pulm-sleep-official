@@ -84,6 +84,6 @@ test("reviews show the five Google reviews once to screen readers, with links to
     await expect(reviews).toContainText("I put complete trust in Dr. Hafeez");
     await expect(reviews.getByRole("link", { name: /Read all reviews on Google/ })).toHaveAttribute("href", /placeid=/);
   }
-  await expect(page.getByRole("link", { name: "PulmSleep on Facebook" })).toHaveAttribute("href", /facebook\.com/);
-  await expect(page.getByRole("link", { name: "PulmSleep on Instagram" })).toHaveAttribute("href", /instagram\.com\/pulmsleep/);
+  await expect(page.getByRole("link", { name: "Follow PulmSleep on Facebook" })).toHaveAttribute("href", /facebook\.com/);
+  await expect(page.getByRole("link", { name: "Follow PulmSleep on Instagram (@pulmsleep)" })).toHaveAttribute("href", /instagram\.com\/pulmsleep/);
 });

@@ -2,7 +2,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { img } from "@/lib/images";
-import { SOCIAL } from "@/lib/site";
+import { SocialStrip } from "@/components/SocialLinks";
 
 /** Animated site footer, ported verbatim from the design (identical on every inner page). */
 export function Footer() {
@@ -32,20 +32,6 @@ export function Footer() {
         <Link href="/therapy" className="fl" style={{ marginTop: "12px", fontSize: "15px", color: "#bfe3ff" }}>
           New: FDA-approved therapy for weight loss in sleep apnea patients →
         </Link>
-        <div className="foot-social">
-          <a href={SOCIAL.facebook} target="_blank" rel="noopener noreferrer" aria-label="PulmSleep on Facebook">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1z" />
-            </svg>
-          </a>
-          <a href={SOCIAL.instagram} target="_blank" rel="noopener noreferrer" aria-label="PulmSleep on Instagram">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" aria-hidden="true">
-              <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
-              <circle cx="12" cy="12" r="4" />
-              <circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" />
-            </svg>
-          </a>
-        </div>
       </div>
       <div className="fc" style={{ "--i": "1", position: "relative" }}>
         <b className="fh">
@@ -116,6 +102,9 @@ export function Footer() {
             Mon–Fri, 9:00 AM – 4:00 PM
           </span>
         </div>
+      </div>
+      <div className="foot-soc">
+        <SocialStrip />
       </div>
       <p className="fi foot-legal" style={{ "--i": "6", gridColumn: "span 4", borderTop: "1px solid rgba(255,255,255,.3)", paddingTop: "20px", fontSize: "14px", color: "#dcecf9", position: "relative", marginRight: "70px" }}>
         {"© 2026 Pulmonary & Sleep Associates of Mercer Bucks · For medical emergencies call 911."}

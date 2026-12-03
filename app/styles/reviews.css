@@ -71,11 +71,3 @@
   .inner .rv-stars svg.on { animation: none; }
 }
 
-/* footer social links */
-.inner .foot-social { display: flex; gap: 10px; margin-top: 18px; }
-.inner .foot-social a {
-  width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; color: #fff;
-  background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.35);
-  transition: transform .35s cubic-bezier(.2,.8,.2,1), background .25s, color .25s;
-}
-.inner .foot-social a:hover { transform: translateY(-4px) scale(1.08); background: #fff; color: #1b5fa6; }
