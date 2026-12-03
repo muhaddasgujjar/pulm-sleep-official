@@ -10,6 +10,11 @@ const pages: { path: string; h1: RegExp; cta: { name: RegExp; href: string } }[]
   { path: "/therapy", h1: /FDA-approved therapy/, cta: { name: /Book an appointment/, href: "/book" } },
 ];
 
+// The opening name reveal plays once per session; most tests start after it, as a returning visitor would.
+test.beforeEach(async ({ page }, info) => {
+  if (!info.title.startsWith("intro")) await page.addInitScript(() => sessionStorage.setItem("ps-intro", "1"));
+});
+
 function trackErrors(page: Page) {
   const errors: string[] = [];
   page.on("console", (m) => m.type() === "error" && errors.push(m.text()));
@@ -55,4 +60,17 @@ test("mobile menu opens a glass sheet with all links", async ({ page, isMobile }
   await expect(sheet).toBeVisible();
   await sheet.getByRole("link", { name: "Our Doctors" }).click();
   await expect(page).toHaveURL(/\/doctors$/);
+});
+
+test("intro reveals the practice name, then gets out of the way and does not replay in the session", async ({ page }) => {
+  await page.goto("/");
+  const intro = page.locator(".intro");
+  await expect(intro).toBeVisible();
+  await expect(intro).toContainText("Pulmonary & Sleep Associates");
+  await expect(intro).toContainText("of Mercer Bucks");
+  await expect(intro).toHaveCount(0, { timeout: 5000 });
+  await page.getByRole("link", { name: /Book Appointment/ }).first().click();
+  await expect(page).toHaveURL(/\/book$/);
+  await page.reload();
+  await expect(page.locator(".intro")).toHaveCount(0);
 });
