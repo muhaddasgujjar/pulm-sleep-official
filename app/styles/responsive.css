@@ -174,6 +174,9 @@
   /* footer */
   .inner .site-footer { grid-template-columns: 1fr !important; gap: 24px !important; padding: 36px 24px 90px !important; border-radius: 32px !important; margin-bottom: 96px !important; }
   .inner .site-footer .foot-legal { margin-right: 0 !important; }
+  .inner .site-footer { grid-template-columns: minmax(0, 1fr) !important; }
+  /* footer links are max-content in the design; on phones the long ones must wrap instead of widening the column */
+  .inner .site-footer .fl { width: auto !important; max-width: 100%; }
   .inner .site-footer .up { right: 22px; bottom: 22px; }
 
   /* sticky Call / Book bar */
@@ -194,10 +197,11 @@
 }
 
 /* =====================================================================
-   THERAPY STORY below 1200px: no sticky scroll-scrub. Smaller lungs, cards stacked underneath,
+   THERAPY STORY below 1200px, and for reduced motion at any width (otherwise every card would show at
+   once, on top of each other): no sticky scroll-scrub. Smaller lungs, cards stacked underneath,
    each card fades up once as it enters (where scroll-driven animation is supported).
    ===================================================================== */
-@media (max-width: 1199px) {
+@media (max-width: 1199px), (prefers-reduced-motion: reduce) {
   .inner .story { height: auto !important; view-timeline: none; }
   .inner .story-stage {
     position: relative !important; top: auto !important; height: auto !important;
@@ -265,4 +269,5 @@
 
 @media (prefers-reduced-motion: reduce) {
   .mobile-sheet.open, .burger i, .home .hm-lungs, .inner .story-lungs { animation: none !important; transition: none !important; }
+  .inner .story-stage .kd.sa.kd { animation: none !important; opacity: 1 !important; transform: none !important; }
 }
