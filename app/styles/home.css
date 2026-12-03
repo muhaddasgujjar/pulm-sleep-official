@@ -1,0 +1,61 @@
+/* Ported verbatim from design-reference/Main.html. Scoped under .home, keyframes prefixed h_ to avoid clashing with inner pages. */
+.home a{color:inherit}
+.home p{margin:0}
+.home .fr{background:linear-gradient(135deg,rgba(255,255,255,.55),rgba(255,255,255,.22));backdrop-filter:blur(22px) saturate(1.2);-webkit-backdrop-filter:blur(22px) saturate(1.2);border:1px solid rgba(255,255,255,.7);box-shadow:0 24px 60px -28px rgba(40,100,170,.45),inset 0 1px 0 rgba(255,255,255,.9)}
+.home .ts{color:#0d3558}
+.home .chip{display:inline-flex;align-items:center;height:30px;padding:0 15px;border-radius:999px;border:1px solid #2b6aa6;font-size:14px;color:#15446e;box-sizing:border-box;transition:background .25s,color .25s,transform .3s,box-shadow .3s}
+.home .chip:hover{background:rgba(255,255,255,.55);color:#1d5f9b}
+.home .chipw{background:#fff;color:#15446e;border-color:#fff}
+.home .nv{display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:999px;font-size:15px;font-weight:500;color:#1d4f80;text-decoration:none;transition:background .25s,transform .3s}
+.home .nv:hover{background:rgba(255,255,255,.6)}
+.home .hov{position:relative;overflow:hidden;transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s,background .25s}
+.home .hov::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.8) 50%,transparent 65%);transform:translateX(-130%);transition:transform .9s;pointer-events:none}
+.home .hov:hover::after{transform:translateX(130%)}
+.home .hov:hover{transform:translateY(-6px) scale(1.04);box-shadow:0 30px 60px -24px rgba(40,100,170,.65),inset 0 1px 0 #fff}
+.home .hov:active{transform:scale(.97)}
+.home .lgo{border-radius:50%;box-shadow:0 10px 24px -10px rgba(13,53,88,.6);transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.home .lgo:hover{transform:rotate(360deg) scale(1.08)}
+.home .w{display:inline-block;animation:h_wpop .9s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(.3s + var(--i)*.09s)}
+@keyframes h_wpop{0%{opacity:0;transform:translateY(24px) scale(.8);filter:blur(8px)}60%{opacity:1;transform:translateY(-5px) scale(1.06);filter:blur(0)}100%{opacity:1;transform:none;filter:none}}
+.home .chip{cursor:pointer}
+.home .chip:hover{transform:translateY(-3px);box-shadow:0 10px 20px -10px rgba(40,100,170,.7)}
+.home .nv{position:relative}
+.home .nv:hover{transform:translateY(-2px);background:rgba(255,255,255,.8)}
+.home .seem:hover{letter-spacing:.06em}
+.home .card{transition:transform .35s,box-shadow .35s}
+.home .card:hover{transform:translateY(-6px) scale(1.03)}
+.home .dsl{transition:transform .4s,box-shadow .4s}
+.home .dsl:hover{transform:scale(1.04);box-shadow:0 16px 30px -14px rgba(10,50,110,.7)}
+.home .dsl img{transition:transform .8s}
+.home .dsl:hover img{transform:scale(1.1)}
+@keyframes h_rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes h_pop{from{opacity:0;transform:scale(.88)}to{opacity:1;transform:none}}
+.home .in{animation:h_rise 1s cubic-bezier(.2,.7,.2,1) backwards}
+.home .pp{animation:h_pop 1.3s cubic-bezier(.2,.7,.2,1) both}
+@keyframes h_bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes h_drift{0%,100%{transform:translate(0,0)}50%{transform:translate(18px,-14px)}}
+@keyframes h_breath{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
+@keyframes h_eq{0%,100%{transform:scaleY(.55)}50%{transform:scaleY(1)}}
+@keyframes h_flow{to{stroke-dashoffset:-32}}
+@keyframes h_slide{0%,38%{transform:translateX(-305px)}50%,88%{transform:translateX(-610px)}100%{transform:translateX(-915px)}}
+@keyframes h_ripple{0%{r:12;opacity:.7}100%{r:34;opacity:0}}
+@keyframes h_draw{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}
+@keyframes h_spin{to{transform:rotate(360deg)}}
+@keyframes h_sheen{0%{transform:translateX(-420px)}100%{transform:translateX(900px)}}
+.home .bob{animation:h_bob 6s ease-in-out infinite}
+.home .bob2{animation:h_bob 7.5s ease-in-out -2s infinite}
+.home .drift{animation:h_drift 14s ease-in-out infinite}
+.home .lungs{transform-origin:320px 420px;animation:h_breath 5s ease-in-out infinite}
+.home .eq{display:block;width:5px;border-radius:3px;background:#5aa8e8;transform-origin:bottom;animation:h_eq 1.6s ease-in-out infinite}
+.home .flow{stroke-dasharray:3 13;animation:h_flow 2.4s linear infinite}
+.home .track{animation:h_slide 10s cubic-bezier(.65,0,.35,1) infinite}
+.home .rip{animation:h_ripple 2.4s ease-out infinite}
+.home .wave{stroke-dasharray:900;animation:h_draw 3s .6s ease-out both}
+.home .spin{transform-origin:center;animation:h_spin 6s linear infinite}
+.home .sheen{animation:h_sheen 7s ease-in-out infinite}
+.home .lw{transform-origin:50% 62%;animation:h_breath 5s ease-in-out infinite,h_pop 1.3s cubic-bezier(.2,.7,.2,1) .3s both}
+@keyframes h_sheenpos{0%{background-position:160% 0}100%{background-position:-60% 0}}
+.home .shn{background:linear-gradient(105deg,rgba(255,255,255,0) 38%,rgba(255,255,255,.75) 50%,rgba(255,255,255,0) 62%);background-size:260% 100%;animation:h_sheenpos 7s ease-in-out infinite;mix-blend-mode:soft-light}
+@keyframes h_hubp{0%,100%{opacity:.45}50%{opacity:1}}
+.home .hub{animation:h_hubp 5s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.home *,.home *::before,.home *::after{animation:none!important;transition:none!important}}

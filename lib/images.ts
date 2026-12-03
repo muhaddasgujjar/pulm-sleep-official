@@ -1,0 +1,18 @@
+import lungs from "@/public/assets/lungs.png";
+import logo from "@/public/assets/logo.png";
+import docHafeez from "@/public/assets/doc_hafeez.jpg";
+import docMalik from "@/public/assets/doc_malik.jpg";
+import officeHamilton from "@/public/assets/office_hamilton.jpg";
+import officeYardley from "@/public/assets/office_yardley.jpg";
+import xrayLungs from "@/public/assets/xray_lungs.jpg";
+
+export const img = { lungs, logo, docHafeez, docMalik, officeHamilton, officeYardley, xrayLungs };
+
+/**
+ * Doctor photo assignment. The design assumed the woman is Dr. Hafeez and the man is Dr. Malik.
+ * If that is wrong, swap the two values here and every page follows.
+ */
+export const doctorPhoto = {
+  hafeez: docHafeez,
+  malik: docMalik,
+};

@@ -1,0 +1,58 @@
+/* Tailwind without preflight: the design relies on browser defaults (content-box sizing etc.). */
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@import "./styles/inner.css";
+@import "./styles/home.css";
+@import "./styles/responsive.css";
+
+@theme {
+  --font-sans: var(--font-inter-tight), system-ui, sans-serif;
+  --color-sky-1: #7fc3f0;
+  --color-sky-2: #5cc8ff;
+  --color-sky-3: #9fdcff;
+  --color-sky-4: #e6f6ff;
+  --color-sky-5: #dcecf9;
+  --color-blue-1: #2f80d0;
+  --color-blue-2: #2a6fc0;
+  --color-blue-3: #2468b8;
+  --color-blue-4: #1b5fa6;
+  --color-blue-5: #1b4f9a;
+  --color-blue-6: #1747b8;
+  --color-slate-blue: #2a5d8f;
+  --color-ink: #0d3558;
+  --color-violet: #6a53a8;
+}
+
+:root {
+  --sky-1: #7fc3f0; --sky-2: #5cc8ff; --sky-3: #9fdcff; --sky-4: #e6f6ff; --sky-5: #dcecf9;
+  --blue-1: #2f80d0; --blue-2: #2a6fc0; --blue-3: #2468b8; --blue-4: #1b5fa6; --blue-5: #1b4f9a;
+  --blue-6: #1747b8; --slate-blue: #2a5d8f; --ink: #0d3558; --violet: #6a53a8;
+  /* --vw / --vh are unitless viewport numbers set by the inline script in app/layout.tsx */
+  --vw: 1440;
+  --vh: 1112;
+}
+
+html { overflow-x: hidden; }
+body {
+  margin: 0;
+  font-family: var(--font-inter-tight), system-ui, sans-serif;
+  color: #0d3558;
+  background: #cfe8f5;
+}
+body:has(.home) { background: #aad6ee; color: #fff; }
+
+/* Accessibility: visible focus on every interactive element (design had none). */
+a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible, textarea:focus-visible, summary:focus-visible {
+  outline: 3px solid #1b5fa6;
+  outline-offset: 3px;
+}
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden;
+  clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+.skip-link {
+  position: absolute; left: 12px; top: -60px; z-index: 100; padding: 10px 16px; border-radius: 999px;
+  background: #fff; color: #0d3558; font-weight: 600; text-decoration: none; transition: top .2s;
+}
+.skip-link:focus { top: 12px; }
