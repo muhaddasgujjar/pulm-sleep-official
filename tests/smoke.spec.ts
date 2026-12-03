@@ -75,3 +75,15 @@ test("intro reveals the practice name on every load, but not when moving between
   await page.reload();
   await expect(page.locator(".intro")).toBeVisible();
 });
+
+test("reviews show the five Google reviews once to screen readers, with links to Google and social profiles", async ({ page }) => {
+  for (const path of ["/doctors", "/approach"]) {
+    await page.goto(path);
+    const reviews = page.locator("#reviews");
+    await expect(reviews.locator('.rv-card:not([aria-hidden="true"])')).toHaveCount(5);
+    await expect(reviews).toContainText("I put complete trust in Dr. Hafeez");
+    await expect(reviews.getByRole("link", { name: /Read all reviews on Google/ })).toHaveAttribute("href", /placeid=/);
+  }
+  await expect(page.getByRole("link", { name: "PulmSleep on Facebook" })).toHaveAttribute("href", /facebook\.com/);
+  await expect(page.getByRole("link", { name: "PulmSleep on Instagram" })).toHaveAttribute("href", /instagram\.com\/pulmsleep/);
+});

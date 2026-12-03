@@ -33,6 +33,12 @@ export const PRACTICE = {
   ],
 } as const;
 
+/** Official social profiles (tracking parameters removed from the shared links). */
+export const SOCIAL = {
+  facebook: "https://www.facebook.com/share/1Heb2S5m79/",
+  instagram: "https://www.instagram.com/pulmsleep/",
+} as const;
+
 export const NAV_LINKS = [
   { href: "/", label: "Home" },
   { href: "/services", label: "Services" },

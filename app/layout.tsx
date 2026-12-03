@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
-import { PRACTICE, SITE_URL } from "@/lib/site";
+import { PRACTICE, SITE_URL, SOCIAL } from "@/lib/site";
 import { IntroReveal } from "@/components/IntroReveal";
 import "./globals.css";
 
@@ -55,6 +55,7 @@ const jsonLd = {
       telephone: "+1-609-710-5526",
       faxNumber: "+1-609-503-4194",
       email: PRACTICE.email,
+      sameAs: [SOCIAL.facebook, SOCIAL.instagram],
       image: `${SITE_URL}/assets/logo.png`,
       medicalSpecialty: ["Pulmonary", "SleepMedicine"],
       address: {

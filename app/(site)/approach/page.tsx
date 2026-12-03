@@ -2,6 +2,7 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import { img } from "@/lib/images";
 import { CtaBand } from "@/components/CtaBand";
+import { Reviews } from "@/components/Reviews";
 
 export const metadata: Metadata = {
   title: "Our approach",
@@ -185,6 +186,7 @@ export default function ApproachPage() {
         </article>
       </div>
       {" "}
+      <Reviews />
       <CtaBand />
       {" "}
     </>

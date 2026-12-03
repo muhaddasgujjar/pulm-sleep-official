@@ -6,6 +6,7 @@
 @import "./styles/home.css";
 @import "./styles/responsive.css";
 @import "./styles/intro.css";
+@import "./styles/reviews.css";
 
 @theme {
   --font-sans: var(--font-inter-tight), system-ui, sans-serif;

@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { doctorPhoto } from "@/lib/images";
 import { CtaBand } from "@/components/CtaBand";
+import { Reviews } from "@/components/Reviews";
 
 export const metadata: Metadata = {
   title: "Our doctors",
@@ -187,6 +188,7 @@ export default function DoctorsPage() {
         </article>
       </div>
       {" "}
+      <Reviews />
       <CtaBand />
       {" "}
     </>
