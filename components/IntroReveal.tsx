@@ -14,7 +14,9 @@ const TOTAL = 3100;
 
 /**
  * Opening name reveal: logo, then "Pulmonary & Sleep Associates of Mercer Bucks", about 3 seconds.
- * Shown once per browser session, skipped for prefers-reduced-motion, and skippable by click or any key.
+ * Plays on every full page load (opening or refreshing the site); moving between pages inside the site does not replay it,
+ * because the root layout stays mounted. Skipped for prefers-reduced-motion, and skippable by click or any key.
+ * Tests and the layout audit opt out by setting sessionStorage "ps-intro" to "1" before load.
  * The decision is made by the inline script in app/layout.tsx before first paint (html[data-intro=active|skip], an attribute
  * React leaves alone on hydration, unlike class), so there is no flash. Without JavaScript the CSS timeline still removes it at 3s.
  */
@@ -28,11 +30,6 @@ export function IntroReveal() {
     if (root.dataset.intro !== "active") {
       setGone(true);
       return;
-    }
-    try {
-      sessionStorage.setItem("ps-intro", "1");
-    } catch {
-      /* storage blocked: the intro simply shows again next load */
     }
     const release = () => root.setAttribute("data-intro", "done");
     // the CSS timeline started at first paint, so measure from navigation start, not from hydration

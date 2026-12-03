@@ -62,7 +62,7 @@ test("mobile menu opens a glass sheet with all links", async ({ page, isMobile }
   await expect(page).toHaveURL(/\/doctors$/);
 });
 
-test("intro reveals the practice name, then gets out of the way and does not replay in the session", async ({ page }) => {
+test("intro reveals the practice name on every load, but not when moving between pages", async ({ page }) => {
   await page.goto("/");
   const intro = page.locator(".intro");
   await expect(intro).toBeVisible();
@@ -71,6 +71,7 @@ test("intro reveals the practice name, then gets out of the way and does not rep
   await expect(intro).toHaveCount(0, { timeout: 5000 });
   await page.getByRole("link", { name: /Book Appointment/ }).first().click();
   await expect(page).toHaveURL(/\/book$/);
-  await page.reload();
   await expect(page.locator(".intro")).toHaveCount(0);
+  await page.reload();
+  await expect(page.locator(".intro")).toBeVisible();
 });
