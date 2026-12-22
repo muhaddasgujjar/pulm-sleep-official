@@ -79,7 +79,11 @@ export default function DoctorsPage() {
               </li>
               <li className="bd" style={{ display: "flex", gap: "12px", fontSize: "17px" }}>
                 <span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#2a6fc0", marginTop: "10px", flex: "none" }} />
-                Internal medicine and pulmonary residency, Columbia University-Harlem Hospital
+                Internal Medicine Residency, Columbia University-Harlem Hospital
+              </li>
+              <li className="bd" style={{ display: "flex", gap: "12px", fontSize: "17px" }}>
+                <span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#2a6fc0", marginTop: "10px", flex: "none" }} />
+                Pulmonary Fellowship training, Columbia University-Harlem Hospital
               </li>
               <li className="bd" style={{ display: "flex", gap: "12px", fontSize: "17px" }}>
                 <span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#2a6fc0", marginTop: "10px", flex: "none" }} />
