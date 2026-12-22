@@ -150,8 +150,7 @@
   .inner .tele-band { padding: 26px 22px !important; }
   .inner .tele-band > .btn { width: 100%; }
 
-  /* doctors */
-  .inner .ph[style*="height: 440px"], .inner .ph[style*="height:440px"] { height: 360px !important; }
+  /* doctors: photos are square (aspect-ratio inline), so they scale with the card */
 
   /* locations */
   .inner .mapbox { aspect-ratio: auto; height: 420px !important; }

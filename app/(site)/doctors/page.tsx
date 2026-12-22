@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { doctorPhoto } from "@/lib/images";
+import { doctorPortrait } from "@/lib/images";
 import { CtaBand } from "@/components/CtaBand";
 import { Reviews } from "@/components/Reviews";
 
@@ -48,8 +48,8 @@ export default function DoctorsPage() {
       {" "}
       <div className="rg rg-2" style={{ marginTop: "40px", display: "grid", gridTemplateColumns: "repeat(2,minmax(0,1fr))", gap: "24px", alignItems: "stretch" }}>
         <article className="fr hov in" style={{ borderRadius: "44px", padding: "22px", boxSizing: "border-box", display: "flex", flexDirection: "column", animationDelay: "0.4s" }}>
-          <div className="ph" style={{ position: "relative", height: "440px", borderRadius: "30px", overflow: "hidden", background: "#dbeaf6" }}>
-            <Image src={doctorPhoto.hafeez} alt="Dr. Fareeha Hafeez" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 14%", display: "block" }} />
+          <div className="ph doc-photo" style={{ position: "relative", aspectRatio: "1 / 1", borderRadius: "30px", overflow: "hidden", background: "#dbeaf6" }}>
+            <Image src={doctorPortrait.hafeez} alt="Dr. Fareeha Hafeez outside the Pulmonary & Sleep Associates office" placeholder="blur" sizes="(max-width: 767px) 100vw, 50vw" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "60% 30%", display: "block" }} />
             <div aria-hidden="true" style={{ position: "absolute", inset: "0", background: "linear-gradient(180deg,rgba(13,53,88,0) 60%,rgba(13,53,88,.45))" }} />
             <span className="chip" style={{ position: "absolute", left: "18px", bottom: "18px", background: "rgba(255,255,255,.85)", backdropFilter: "blur(10px)" }}>
               Board-certified
@@ -105,8 +105,8 @@ export default function DoctorsPage() {
           </div>
         </article>
         <article className="fr hov in" style={{ borderRadius: "44px", padding: "22px", boxSizing: "border-box", display: "flex", flexDirection: "column", animationDelay: "0.55s" }}>
-          <div className="ph" style={{ position: "relative", height: "440px", borderRadius: "30px", overflow: "hidden", background: "#dbeaf6" }}>
-            <Image src={doctorPhoto.malik} alt="Dr. Nasir Malik" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 12%", display: "block" }} />
+          <div className="ph doc-photo" style={{ position: "relative", aspectRatio: "1 / 1", borderRadius: "30px", overflow: "hidden", background: "#dbeaf6" }}>
+            <Image src={doctorPortrait.malik} alt="Dr. Nasir Malik outside the Pulmonary & Sleep Associates office" placeholder="blur" sizes="(max-width: 767px) 100vw, 50vw" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 55%", display: "block" }} />
             <div aria-hidden="true" style={{ position: "absolute", inset: "0", background: "linear-gradient(180deg,rgba(13,53,88,0) 60%,rgba(13,53,88,.45))" }} />
             <span className="chip" style={{ position: "absolute", left: "18px", bottom: "18px", background: "rgba(255,255,255,.85)", backdropFilter: "blur(10px)" }}>
               Board-certified

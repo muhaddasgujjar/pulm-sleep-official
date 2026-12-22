@@ -2,6 +2,8 @@ import lungs from "@/public/assets/lungs.png";
 import logo from "@/public/assets/logo.png";
 import docHafeez from "@/public/assets/doc_hafeez.jpg";
 import docMalik from "@/public/assets/doc_malik.jpg";
+import drFareeha from "@/public/assets/dr_fareeha.jpg";
+import drNasir from "@/public/assets/dr_nasir.jpg";
 import officeHamilton from "@/public/assets/office_hamilton.jpg";
 import officeYardley from "@/public/assets/office_yardley.jpg";
 import xrayLungs from "@/public/assets/xray_lungs.jpg";
@@ -15,4 +17,10 @@ export const img = { lungs, logo, docHafeez, docMalik, officeHamilton, officeYar
 export const doctorPhoto = {
   hafeez: docHafeez,
   malik: docMalik,
+};
+
+/** Full portraits at the office entrance, used on the Our doctors page. */
+export const doctorPortrait = {
+  hafeez: drFareeha,
+  malik: drNasir,
 };
