@@ -4,6 +4,7 @@ import Link from "next/link";
 import { img } from "@/lib/images";
 import { SocialStrip } from "@/components/SocialLinks";
 import { PayBillButton } from "@/components/BillingInfo";
+import { LEGAL_LINKS } from "@/components/LegalPage";
 
 /** Animated site footer, ported verbatim from the design (identical on every inner page). */
 export function Footer() {
@@ -107,6 +108,13 @@ export function Footer() {
       </div>
       <p className="fi foot-legal" style={{ "--i": "6", gridColumn: "span 4", borderTop: "1px solid rgba(255,255,255,.3)", paddingTop: "20px", fontSize: "14px", color: "#dcecf9", position: "relative", marginRight: "70px" }}>
         {"© 2026 Pulmonary & Sleep Associates of Mercer Bucks · For medical emergencies call 911."}
+        <span className="foot-legal-links">
+          {LEGAL_LINKS.map((l) => (
+            <Link key={l.href} href={l.href}>
+              {l.label}
+            </Link>
+          ))}
+        </span>
       </p>
       <a href="#top" className="up" aria-label="Back to top">
         <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">

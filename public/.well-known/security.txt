@@ -1,0 +1,7 @@
+# Security contact for pulmsleep.org (RFC 9116)
+# To report a security vulnerability in this website, email the address below.
+# Please do not include patient information in reports.
+Contact: mailto:info@pulmsleep.org
+Expires: 2027-12-22T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://pulmsleep.org/.well-known/security.txt

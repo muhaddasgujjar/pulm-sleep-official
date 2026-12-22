@@ -9,6 +9,7 @@
 @import "./styles/reviews.css";
 @import "./styles/social.css";
 @import "./styles/billing.css";
+@import "./styles/legal.css";
 
 @theme {
   --font-sans: var(--font-inter-tight), system-ui, sans-serif;
