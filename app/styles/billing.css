@@ -8,8 +8,11 @@
 .inner .bill-trigger:focus-visible { outline: 2px solid #9fd2fb; outline-offset: 4px; border-radius: 4px; }
 
 .bill-dialog {
-  border: 0; padding: 0; margin: auto; background: transparent; overflow: visible;
-  width: min(460px, calc(100vw - 32px)); max-height: calc(100dvh - 32px);
+  border: 0; padding: 0; margin: auto; background: transparent;
+  width: min(460px, calc(100vw - 32px)); max-width: none;
+  /* on short screens (phone in landscape) the card scrolls inside the dialog instead of being cut off */
+  max-height: calc(100vh - 24px); max-height: calc(100dvh - 24px); overflow-y: auto; overscroll-behavior: contain;
+  border-radius: 36px; scrollbar-width: none;
   font-family: var(--font-inter-tight), system-ui, sans-serif; color: #fff;
 }
 .bill-dialog::backdrop {
@@ -96,11 +99,51 @@
   85% { transform: rotate(-10deg); } 90% { transform: rotate(6deg); }
 }
 
+.bill-dialog::-webkit-scrollbar { display: none; }
+
+/* phones */
 @media (max-width: 480px) {
+  .bill-dialog { width: calc(100vw - 24px); border-radius: 30px; }
   .bill-card { padding: 36px 20px 22px; border-radius: 30px; }
   .bill-h { font-size: 25px; }
+  .bill-p { font-size: 15px; }
   .bill-call { gap: 12px; padding: 12px 18px 12px 12px; }
   .bill-call-txt b { font-size: 23px; }
+}
+
+/* very narrow phones (320px): keep the number on one line */
+@media (max-width: 359px) {
+  .bill-card { padding: 34px 14px 20px; }
+  .bill-h { font-size: 22px; }
+  .bill-call { gap: 10px; padding: 10px 14px 10px 10px; }
+  .bill-call-ic { width: 42px; height: 42px; }
+  .bill-call-txt b { font-size: 20px; }
+}
+
+/* short screens (phone in landscape, small laptop windows): compact layout */
+@media (max-height: 560px) {
+  .bill-card { padding: 22px 26px 18px; }
+  .bill-ic { width: 56px; height: 56px; }
+  .bill-ic svg { width: 26px; height: 26px; }
+  .bill-eb { margin-top: 10px; }
+  .bill-h { font-size: 24px; }
+  .bill-p { margin-top: 8px; font-size: 15px; }
+  .bill-call { margin-top: 14px; }
+  .bill-done { margin-top: 10px; padding: 8px 24px; }
+  .bill-x { top: 12px; right: 12px; width: 36px; height: 36px; }
+}
+
+/* very short screens (phone in landscape): drop the decorative icon so everything fits without scrolling */
+@media (max-height: 420px) {
+  .bill-ic { display: none; }
+  .bill-eb { margin-top: 0; }
+  .bill-card { padding-top: 18px; }
+}
+
+/* large screens: a little more presence */
+@media (min-width: 1600px) and (min-height: 800px) {
+  .bill-dialog { width: 500px; }
+  .bill-h { font-size: 33px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
