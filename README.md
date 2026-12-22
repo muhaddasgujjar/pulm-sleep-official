@@ -49,7 +49,7 @@ Copy `.env.example` to `.env.local`.
 | `app/(site)/{services,doctors,approach,locations,book,therapy}/page.tsx` | Inner pages |
 | `components/` | `Nav` (banner, nav, mobile sheet, mobile bar), `Footer`, `CtaBand`, `BookForm`, `SiteDecor` |
 | `lib/site.ts` | Practice data (phone, offices, hours, nav links) |
-| `lib/images.ts` | Images, including `doctorPhoto`: **swap the two values there if the photo assignment is wrong** |
+| `lib/images.ts` | Images, including the doctor photos: `doctorPortrait` (Our doctors page), `doctorThumb` (homepage), `doctorCard` (Therapy page) |
 | `lib/appointment.ts` | Form option lists and validation (shared by the form and the API route) |
 | `app/api/appointment-requests/route.ts` | Validates, then forwards to the FastAPI service |
 
