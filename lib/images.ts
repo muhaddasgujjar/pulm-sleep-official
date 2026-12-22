@@ -4,6 +4,8 @@ import docHafeez from "@/public/assets/doc_hafeez.jpg";
 import docMalik from "@/public/assets/doc_malik.jpg";
 import drFareeha from "@/public/assets/dr_fareeha.jpg";
 import drNasir from "@/public/assets/dr_nasir.jpg";
+import drFareehaThumb from "@/public/assets/dr_fareeha_thumb.jpg";
+import drNasirThumb from "@/public/assets/dr_nasir_thumb.jpg";
 import officeHamilton from "@/public/assets/office_hamilton.jpg";
 import officeYardley from "@/public/assets/office_yardley.jpg";
 import xrayLungs from "@/public/assets/xray_lungs.jpg";
@@ -23,4 +25,10 @@ export const doctorPhoto = {
 export const doctorPortrait = {
   hafeez: drFareeha,
   malik: drNasir,
+};
+
+/** Head-and-shoulders crops of the portraits above, for small thumbnails (homepage appointment cards). */
+export const doctorThumb = {
+  hafeez: drFareehaThumb,
+  malik: drNasirThumb,
 };

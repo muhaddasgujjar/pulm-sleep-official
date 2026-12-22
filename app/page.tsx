@@ -2,7 +2,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { doctorPhoto, img } from "@/lib/images";
+import { doctorThumb, img } from "@/lib/images";
 import { MobileActionBar, Nav } from "@/components/Nav";
 
 export const metadata: Metadata = {
@@ -189,7 +189,7 @@ export default function HomePage() {
               </div>
             </div>
             <div className="dsl" style={{ width: "84px", height: "80px", borderRadius: "10px", overflow: "hidden", flex: "none" }}>
-              <Image src={doctorPhoto.malik} alt="Dr. Nasir Malik" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 18%", display: "block" }} />
+              <Image src={doctorThumb.malik} alt="Dr. Nasir Malik" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 30%", display: "block" }} />
             </div>
           </div>
           <div style={{ flex: "none", width: "293px", height: "106px", boxSizing: "border-box", borderRadius: "14px", background: "linear-gradient(135deg,#2f80d0,#2468b8)", padding: "16px 14px 14px 20px", display: "flex", justifyContent: "space-between" }}>
@@ -208,7 +208,7 @@ export default function HomePage() {
               </div>
             </div>
             <div className="dsl" style={{ width: "84px", height: "80px", borderRadius: "10px", overflow: "hidden", flex: "none" }}>
-              <Image src={doctorPhoto.hafeez} alt="Dr. Fareeha Hafeez" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 20%", display: "block" }} />
+              <Image src={doctorThumb.hafeez} alt="Dr. Fareeha Hafeez" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 30%", display: "block" }} />
             </div>
           </div>
           <div style={{ flex: "none", width: "293px", height: "106px", boxSizing: "border-box", borderRadius: "14px", background: "linear-gradient(135deg,#2f80d0,#2468b8)", padding: "16px 14px 14px 20px", display: "flex", justifyContent: "space-between" }}>
@@ -227,7 +227,7 @@ export default function HomePage() {
               </div>
             </div>
             <div className="dsl" style={{ width: "84px", height: "80px", borderRadius: "10px", overflow: "hidden", flex: "none" }}>
-              <Image src={doctorPhoto.malik} alt="Dr. Nasir Malik" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 18%", display: "block" }} />
+              <Image src={doctorThumb.malik} alt="Dr. Nasir Malik" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 30%", display: "block" }} />
             </div>
           </div>
           <div style={{ flex: "none", width: "293px", height: "106px", boxSizing: "border-box", borderRadius: "14px", background: "linear-gradient(135deg,#2f80d0,#2468b8)", padding: "16px 14px 14px 20px", display: "flex", justifyContent: "space-between" }}>
@@ -246,7 +246,7 @@ export default function HomePage() {
               </div>
             </div>
             <div className="dsl" style={{ width: "84px", height: "80px", borderRadius: "10px", overflow: "hidden", flex: "none" }}>
-              <Image src={doctorPhoto.hafeez} alt="Dr. Fareeha Hafeez" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 20%", display: "block" }} />
+              <Image src={doctorThumb.hafeez} alt="Dr. Fareeha Hafeez" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 30%", display: "block" }} />
             </div>
           </div>
           <div style={{ flex: "none", width: "293px", height: "106px", boxSizing: "border-box", borderRadius: "14px", background: "linear-gradient(135deg,#2f80d0,#2468b8)", padding: "16px 14px 14px 20px", display: "flex", justifyContent: "space-between" }}>
