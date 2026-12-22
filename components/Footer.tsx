@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { img } from "@/lib/images";
 import { SocialStrip } from "@/components/SocialLinks";
+import { PayBillButton } from "@/components/BillingInfo";
 
 /** Animated site footer, ported verbatim from the design (identical on every inner page). */
 export function Footer() {
@@ -94,9 +95,7 @@ export function Footer() {
           <a className="fl fi" style={{ "--i": "3" }} href="tel:+18447053309">
             Billing: 844-705-3309
           </a>
-          <a className="fl fi" style={{ "--i": "4" }} href="https://pay.balancecollect.com/m/pandsa" target="_blank" rel="noopener noreferrer">
-            Pay a bill →
-          </a>
+          <PayBillButton style={{ "--i": "4" }} />
           <span className="fi" style={{ "--i": "5", display: "block", color: "#dcecf9", fontSize: "15px" }}>
             <i className="live" />
             Mon–Fri, 9:00 AM – 4:00 PM

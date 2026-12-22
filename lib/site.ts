@@ -9,7 +9,6 @@ export const PRACTICE = {
   email: "info@pulmsleep.org",
   billingPhone: "844-705-3309",
   billingHref: "tel:+18447053309",
-  payUrl: "https://pay.balancecollect.com/m/pandsa",
   hours: "Monday to Friday, 9:00 AM to 4:00 PM",
   offices: [
     {
