@@ -2,7 +2,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { img, doctorPhoto } from "@/lib/images";
+import { img, doctorCard } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "FDA-approved therapy for weight loss in sleep apnea patients",
@@ -742,7 +742,7 @@ export default function TherapyPage() {
       <div className="rg rg-2" style={{ marginTop: "28px", display: "grid", gridTemplateColumns: "repeat(2,minmax(0,1fr))", gap: "20px" }}>
         <article className="fr hov in doc-mini" style={{ borderRadius: "36px", padding: "22px", display: "flex", gap: "22px", alignItems: "center", animationDelay: ".3s" }}>
           <div className="ph" style={{ flex: "none", width: "130px", height: "150px", borderRadius: "24px", overflow: "hidden" }}>
-            <Image src={doctorPhoto.hafeez} alt="Dr. Fareeha Hafeez" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 14%", display: "block" }} />
+            <Image src={doctorCard.hafeez} alt="Dr. Fareeha Hafeez" placeholder="blur" sizes="(max-width: 767px) 100vw, 130px" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 25%", display: "block" }} />
           </div>
           <div style={{ flex: "1" }}>
             <h3 className="h3" style={{ fontSize: "26px" }}>
@@ -763,7 +763,7 @@ export default function TherapyPage() {
         </article>
         <article className="fr hov in doc-mini" style={{ borderRadius: "36px", padding: "22px", display: "flex", gap: "22px", alignItems: "center", animationDelay: ".3s" }}>
           <div className="ph" style={{ flex: "none", width: "130px", height: "150px", borderRadius: "24px", overflow: "hidden" }}>
-            <Image src={doctorPhoto.malik} alt="Dr. Nasir Malik" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 12%", display: "block" }} />
+            <Image src={doctorCard.malik} alt="Dr. Nasir Malik" placeholder="blur" sizes="(max-width: 767px) 100vw, 130px" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "40% 20%", display: "block" }} />
           </div>
           <div style={{ flex: "1" }}>
             <h3 className="h3" style={{ fontSize: "26px" }}>
